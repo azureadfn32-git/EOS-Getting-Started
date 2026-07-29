@@ -1,0 +1,9 @@
+scripts:
+  - name: e.g., dev server
+    command: e.g., npm server
+    triggers: 
+      - session.create
+      - session.archive
+automation:
+  auto_issue_session: true
+  remote_control: true
